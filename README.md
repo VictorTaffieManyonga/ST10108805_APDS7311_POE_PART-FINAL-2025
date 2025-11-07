@@ -2,7 +2,7 @@ APDS7311 POE Web Application
 
 Student: Victor T. Manyonga (ST10108805)
 
-GitHub Repo Link: [Insert your GitHub repo link here]
+GitHub Repo Link: https://github.com/VictorTaffieManyonga/ST10108805_APDS7311_POE_PART-FINAL-2025
 
 Video Submission Link: [Insert your video submission link here]
 
@@ -14,7 +14,7 @@ This web application is a full-stack React + Node.js project, using Firebase for
 
 🛠️ Running the Program
 1️⃣ Clone the Repository
-git clone https://github.com/SE/APDS7311POE.git
+git clone https://github.com/VictorTaffieManyonga/ST10108805_APDS7311_POE_PART-FINAL-2025.git
 
 
 Open the project in Visual Studio Code.
